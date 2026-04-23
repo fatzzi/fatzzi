@@ -12,9 +12,6 @@ Hi, I'm Fatima! <br>I’m a CS student at IBA in Pakistan with a massive soft sp
 ![](https://streak-stats.demolab.com/?user=fatzzi&theme=midnight-purple&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=fatzzi&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=fatzzi&theme=midnight-purple&no-frame=false&no-bg=false&margin-w=4)
-
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
 
