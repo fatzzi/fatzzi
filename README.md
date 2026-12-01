@@ -1,17 +1,34 @@
-#  About Me:
-Hi, I'm Fatima! <br>I’m a CS student at IBA in Pakistan with a massive soft spot for the cosmos and artificial intelligence. Most of my screen time goes into exploring the intersection of machine learning and astronomy—specifically, building AI to hunt for exoplanets!<br><br>I also hate the taste of coffee, yet I force myself to drink it every single morning. It’s a lot like my relationship with high-stress situations and mind-bending bugs—I complain about the chaos the whole time, but I always come back for more.<br><br>When I'm not writing code to explore the stars, you can usually find me diving into creative writing projects and waiting for my daily caffeine headache to pass.
+<p align="center"><img src="assets/header.svg" width="100%" alt="Hi, I'm Fatima, a CS student at IBA Karachi exploring space, AI and cybersecurity. I hunt for exoplanets with machine learning, dissect malware to see what it is up to, squeeze neural nets into RISC-V assembly, and build apps, tools and games."></p>
 
+I'm a CS student at IBA Karachi with a massive soft spot for the cosmos and artificial intelligence, and a growing habit of poking at cybersecurity. When I'm not pointing code at the stars, you'll usually find me crocheting.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/fatima-kaleem-94a654321/) 
+### `ls ./things-i-built`
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Markdown](https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white) ![LaTeX](https://img.shields.io/badge/latex-%23008080.svg?style=for-the-badge&logo=latex&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=for-the-badge&logo=unrealengine&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=for-the-badge&logo=cmake&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![Prezi](https://img.shields.io/badge/Prezi-%23000000.svg?style=for-the-badge&logo=Prezi&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=fatzzi&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=fatzzi&theme=midnight-purple&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=fatzzi&theme=midnight-purple&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<p align="center">
+<a href="https://github.com/fatzzi/Exoplanet-Transit-Detection-Using-NASA-Kepler-Data"><img src="assets/exoplanet.svg" width="49%" alt="Exoplanet Detection: ranking Kepler signals by how likely they are to be real planets"></a>
+<a href="https://github.com/fatzzi/state-space-s4"><img src="assets/galaxy.svg" width="49%" alt="S4D Galaxy Classifier: from PyTorch to C, RISC-V assembly and vector instructions"></a>
+<a href="https://github.com/fatzzi/lumma-static-analysis-lab"><img src="assets/lumma.svg" width="49%" alt="Lumma Stealer Lab: static malware and network capture analysis"></a>
+<a href="https://github.com/fatzzi/InIBA"><img src="assets/iniba.svg" width="49%" alt="InIBA: a social app for verified IBA students, in progress"></a>
+<a href="https://github.com/fatzzi/celestial-body-db"><img src="assets/celestial.svg" width="49%" alt="Celestial Body Database: PostgreSQL, Express and React"></a>
+<a href="https://github.com/fatzzi/quick-file-converter"><img src="assets/converter.svg" width="49%" alt="Quick File Converter: select a file, press Q, pick a format"></a>
+</p>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=gruvbox)
+<p align="center"><img src="assets/security.svg" width="100%" alt="Currently exploring cybersecurity: malware analysis, network forensics, reverse engineering and CTF-style binary exploitation."></p>
 
+<p align="center"><a href="https://github.com/fatzzi/The-Great-Bakra-Escape"><img src="assets/arcade.svg" width="100%" alt="C++ games: The Great Bakra Escape, UNO, Dungeon Escape"></a></p>
+
+**Also in the lab:** [evolving a half-cheetah's gait](https://github.com/fatzzi/Evolutionary-Optimization-of-Keyframe) · [Karachi crime patterns with Bayesian networks](https://github.com/fatzzi/Karachi-Urban-Crime-Analysis-with-bayesian-Network-GeNie) · [a 16-bit CPU in Logisim](https://github.com/fatzzi/16_bit_CPU_logism) · [my DSA notes](https://github.com/fatzzi/Data_Structures_Algorithms)
+
+### `cat toolbox.txt`
+
+```text
+languages   Python · C · C++ · Dart · TypeScript · SQL · RISC-V assembly
+ml + data   PyTorch · TensorFlow · scikit-learn · NumPy · pandas · Matplotlib
+building    Flutter · FastAPI · React · Express · PostgreSQL · Docker
+security    tshark · YARA · capa · radare2 · ClamAV
+playing     Raylib · Unity · Unreal · Arduino
+```
+
+<p align="center"><img src="assets/coffee.svg" width="100%" alt="I hate the taste of coffee and drink it every morning anyway. Same deal with bugs. Off the keyboard, I crochet."></p>
+
+<p align="center"><a href="https://www.linkedin.com/in/fatima-kaleem-94a654321/"><img src="https://img.shields.io/badge/LinkedIn-say%20hi-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a></p>
